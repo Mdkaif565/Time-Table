@@ -1,0 +1,38 @@
+table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+ 
+}
+#time{
+    padding-left: 55px;
+    font-size: 50px;
+    
+
+}
+#slab{
+    background: #ade8f4;
+}
+#klab{
+    background: #ffe5ec;
+}
+tr:nth-child(even){
+    background: #f2e9e4;
+}
+th:nth-child(even), td:nth-child(even){
+    background: #e8e2d0;
+}
+tr:nth-child(odd){
+    background: #fbf8cc;
+}
+body{
+
+  font-family: "Rye", serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+@font-face{
+    font-family: "Rye";
+}
